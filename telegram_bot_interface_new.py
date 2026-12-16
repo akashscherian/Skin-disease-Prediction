@@ -30,7 +30,7 @@ async def photo_handler(update: Update, context: CallbackContext) -> None:
     os.remove("image.jpg")
 
 def main():
-    application = Application.builder().token().build()
+    application = Application.builder().token(os.environ["TELEGRAM_BOT_TOKEN"]).build()
     
     
     start_handler = CommandHandler('start', start)
