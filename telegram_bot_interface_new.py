@@ -21,7 +21,7 @@ async def photo_handler(update: Update, context: CallbackContext) -> None:
     img = image.load_img(img_path, target_size=(300, 300))
     img_array = image.img_to_array(img)
     img_array = np.expand_dims(img_array, axis=0)
-    img_array /= 300
+    img_array /= 255  # same scaling as training (ImageDataGenerator rescale=1/255)
     pred = model.predict(img_array)
     result = np.argmax(pred[0])
     print(result)
