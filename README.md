@@ -1,6 +1,10 @@
 # Skin Disease Prediction (DermaNet + Telegram Bot)
 
-Image-based skin disease classification using a TensorFlow/Keras model trained on the Kaggle **DermaNet** dataset, paired with a Telegram bot interface for real-time inference.
+A two-class skin image classifier (fungal infections vs. urticaria/hives) with a Telegram bot: send a photo, get a prediction. It fine-tunes **InceptionV3** on two classes of the Kaggle **DermaNet** dataset.
+
+**Result:** 86% validation accuracy in the last epoch, on 378 validation images (1,512 for training). See the notebook for the confusion matrix.
+
+> Learning project only. It knows two conditions, will always pick one of them, and must not be used for medical advice.
 
 ---
 
