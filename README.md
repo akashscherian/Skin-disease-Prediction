@@ -2,9 +2,9 @@
 
 A two-class skin image classifier (fungal infections vs. urticaria/hives) with a Telegram bot: send a photo, get a prediction. It fine-tunes **InceptionV3** on two classes of the Kaggle **DermaNet** dataset.
 
-**Result:** 86% validation accuracy in the last epoch, on 378 validation images (1,512 for training). See the notebook for the confusion matrix.
+**Result:** 86% validation accuracy, but the model labelled all 378 validation images as fungal. It got all 325 fungal images right and all 53 hives images wrong, so 86% is just the share of the larger class. See the confusion matrix in the notebook. It was trained on 1,512 images.
 
-> Learning project only. It knows two conditions, will always pick one of them, and must not be used for medical advice.
+> Learning project only. It knows only two conditions, does not reliably tell them apart, and must not be used for medical advice.
 
 ---
 
